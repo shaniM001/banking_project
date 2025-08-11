@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@theme{
+    --color:primary:red;
+        
+
+    --font-header: "Montserrat" ,"Merriweather";
+    --text-hsize:1.3rem;
+    --font-para: "Inter", "sans-serif";
+    --spacing:1rem;
+    
+}
+.bg-pink-500 {
+    background-color: var(--color-pink-500) /* oklch(0.656 0.241 354.308) = #f6339a */;
+}

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SanasaBank - Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a8a',
+            secondary: '#0ea5e9',
+            accent: '#facc15',
+            light: '#f8fafc'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-light text-gray-800">
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center p-6 shadow-md bg-white sticky top-0 z-50">
+    <div class="text-2xl font-extrabold text-primary">SanasaBank</div>
+    <nav class="space-x-6 hidden md:block">
+      <a href="#" class="text-gray-600 hover:text-primary transition">Home</a>
+      <a href="#services" class="text-gray-600 hover:text-primary transition">Services</a>
+      <a href="#about" class="text-gray-600 hover:text-primary transition">About</a>
+      <a href="#contact" class="text-gray-600 hover:text-primary transition">Contact</a>
+    </nav>
+    <a href="register.html" class="bg-primary text-white px-4 py-2 rounded-md hover:bg-secondary transition">Apply Now</a>
+  </header>
+
+  <!--..............greeting.............................-->
+
+<section class="p-4 rounded-lg mx-6 my-4">
+  <h1 class="text-4xl font-extrabold text-center gradient-text">
+    {{GREETING}} Welcome to SanasaBank — Your Trusted Partner in Finance —
+  </h1>
+</section>
+
+<style>
+  .gradient-text {
+    background: linear-gradient(90deg, #facc15, #0ea5e9, #1e3a8a, #facc15);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 5s ease infinite;
+    background-size: 300% 300%;
+  }
+
+  @keyframes gradientShift {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+</style>
+
+  <!-- Hero Section -->
+  <section class="grid grid-cols-1 md:grid-cols-2 items-center p-10 gap-10 bg-gradient-to-r from-white to-blue-100">
+    <div>
+      <h1 class="text-5xl font-extrabold mb-4 leading-tight">
+        Stay In Control Of Your <span class="text-secondary">Finances</span>
+      </h1>
+      <p class="text-gray-600 mb-6 text-lg">
+        Secure banking. Fast transactions. Trusted service from SanasaBank.
+      </p>
+      <a href="login.html" class="bg-secondary text-white px-6 py-3 rounded-lg shadow-lg hover:bg-primary transition duration-300">
+        Create Account
+      </a>
+    </div>
+    <div>
+      <img src="bank-img/bank-n3.jpg" alt="Happy customer" class="rounded-2xl shadow-2xl">
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-20 bg-white" id="features">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center text-primary mb-14">Why Choose SanasaBank?</h2>
+      <div class="grid md:grid-cols-3 gap-10 text-center">
+        <!-- Secure Banking -->
+        <div class="group p-8 shadow-xl rounded-xl hover:shadow-2xl hover:scale-105 bg-gradient-to-br from-white to-blue-50 transition duration-300">
+          <img src="bank-img/3sec.png" alt="Secure" class="mx-auto w-14 mb-4">
+          <h3 class="text-xl font-bold mb-2">Secure Banking</h3>
+          <p class="text-gray-600">We use top-tier security protocols to keep your information safe.</p>
+        </div>
+        <!-- Instant Transfers -->
+        <div class="group p-8 shadow-xl rounded-xl hover:shadow-2xl hover:scale-105 bg-gradient-to-br from-white to-blue-50 transition duration-300">
+          <img src="bank-img/trans.png" alt="Transfer" class="mx-auto w-14 mb-4">
+          <h3 class="text-xl font-bold mb-2">Instant Transfers</h3>
+          <p class="text-gray-600">Send and receive money anytime, anywhere instantly.</p>
+        </div>
+        <!-- 24/7 Support -->
+        <div class="group p-8 shadow-2xl rounded-xl bg-gradient-to-tr from-blue-50 to-blue-200 hover:scale-105 transition duration-300">
+          <img src="bank-img/service.jpg" alt="Support" class="mx-auto w-14 mb-4">
+          <h3 class="text-xl font-bold mb-2">24/7 Support</h3>
+          <p class="text-gray-800">Our team is available anytime to assist you with friendly, fast and reliable support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="py-20 bg-gray-50" id="services">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-primary">Our Services</h2>
+      <p class="text-gray-600 mt-2 text-lg">Explore our wide range of digital banking services designed for your convenience.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-6">
+      <!-- Single Service Card Template -->
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl hover:bg-blue-50 hover:scale-105 transition-all text-center">
+        <img src="https://img.icons8.com/ios-filled/50/000000/money-transfer.png" class="mx-auto mb-4" />
+        <h3 class="font-semibold mb-2">Money Transfer</h3>
+        <p class="text-sm text-gray-500">Send money instantly to any local or international account.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl hover:bg-blue-50 hover:scale-105 transition-all text-center">
+        <img src="https://img.icons8.com/ios-filled/50/000000/withdrawal.png" class="mx-auto mb-4" />
+        <h3 class="font-semibold mb-2">Withdraw</h3>
+        <p class="text-sm text-gray-500">Easily withdraw funds from your account at any time.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl hover:bg-blue-50 hover:scale-105 transition-all text-center">
+        <img src="https://img.icons8.com/ios-filled/50/000000/bank.png" class="mx-auto mb-4" />
+        <h3 class="font-semibold mb-2">Bank Deposit</h3>
+        <p class="text-sm text-gray-500">Deposit cash or cheques securely into your bank account.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl hover:bg-blue-50 hover:scale-105 transition-all text-center">
+        <img src="https://img.icons8.com/?size=50&id=77128&format=png&color=000000" class="mx-auto mb-4" />
+        <h3 class="font-semibold mb-2">Online Payment</h3>
+        <p class="text-sm text-gray-500">Pay for goods, services and bills online with ease.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl hover:bg-blue-50 hover:scale-105 transition-all text-center">
+        <img src="https://img.icons8.com/?size=50&id=2806&format=png&color=000000" class="mx-auto mb-4" />
+        <h3 class="font-semibold mb-2">Loan Services</h3>
+        <p class="text-sm text-gray-500">Apply for personal, home or business loans with low rates.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl hover:bg-blue-50 hover:scale-105 transition-all text-center">
+        <img src="https://img.icons8.com/ios-filled/50/bill.png" class="mx-auto mb-4" />
+        <h3 class="font-semibold mb-2">Bill Payments</h3>
+        <p class="text-sm text-gray-500">Settle your utility and telecom bills instantly online.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl hover:bg-blue-50 hover:scale-105 transition-all text-center">
+        <img src="https://img.icons8.com/ios-filled/50/add-user-group-man-man.png" class="mx-auto mb-4" />
+        <h3 class="font-semibold mb-2">Open Account</h3>
+        <p class="text-sm text-gray-500">Open savings or current accounts within minutes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-white py-20 px-6">
+    <div class="max-w-5xl mx-auto text-left">
+      <h2 class="text-4xl font-bold text-primary mb-6 text-center">About SanasaBank</h2>
+      <p class="text-gray-700 mb-4">
+    Sanasa Development Bank PLC (SDB Bank) is a licensed specialized bank in Sri Lanka, established in 1997 under the Banking Act No. 30 of 1988. Founded to serve the SANASA cooperative movement, it focuses on providing financial services to rural and underbanked communities across the country.
+  </p>
+
+  <h3 class="text-2xl font-semibold mt-6 mb-2 text-blue-600">Headquarters</h3>
+  <p class="text-gray-700">No. 12, Edmonton Road, Kirulapone, Colombo 06, Sri Lanka</p>
+
+  <h3 class="text-2xl font-semibold mt-6 mb-2 text-blue-600">Branch Network</h3>
+  <ul class="list-disc list-inside text-gray-700">
+    <li>94 branches nationwide</li>
+    <li>Approximately 1,295 employees</li>
+  </ul>
+
+  <h3 class="text-2xl font-semibold mt-6 mb-2 text-blue-600">Financial Overview (2023)</h3>
+  <table class="w-full text-left border-collapse border border-gray-300 mb-6">
+    <tbody>
+      <tr class="border border-gray-300">
+        <th class="border border-gray-300 px-4 py-2 bg-gray-100">Metric</th>
+        <th class="border border-gray-300 px-4 py-2 bg-gray-100">Value</th>
+      </tr>
+      <tr class="border border-gray-300">
+        <td class="border border-gray-300 px-4 py-2">Revenue</td>
+        <td class="border border-gray-300 px-4 py-2">LKR 30.8 billion</td>
+      </tr>
+      <tr class="border border-gray-300">
+        <td class="border border-gray-300 px-4 py-2">Operating Income</td>
+        <td class="border border-gray-300 px-4 py-2">LKR 7.53 billion</td>
+      </tr>
+      <tr class="border border-gray-300">
+        <td class="border border-gray-300 px-4 py-2">Net Profit</td>
+        <td class="border border-gray-300 px-4 py-2">LKR 467 million</td>
+      </tr>
+      <tr class="border border-gray-300">
+        <td class="border border-gray-300 px-4 py-2">Total Assets</td>
+        <td class="border border-gray-300 px-4 py-2">LKR 156.96 billion</td>
+      </tr>
+      <tr class="border border-gray-300">
+        <td class="border border-gray-300 px-4 py-2">Equity</td>
+        <td class="border border-gray-300 px-4 py-2">LKR 14.27 billion</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3 class="text-2xl font-semibold mt-6 mb-2 text-blue-600">Mission &amp; Vision</h3>
+  <p class="text-gray-700 mb-4">
+    <strong>Mission:</strong> To provide high-quality, innovative, and competitive financial products and services through customer-friendly channels, assisted by cutting-edge technologies, with a team of diverse talents working in synergy to provide a total solution to stakeholders.
+  </p>
+  <p class="text-gray-700">
+    <strong>Vision:</strong> To be the apex bank of the cooperative sector and a leading partner of national development with a global focus.
+  </p>
+
+  <h3 class="text-2xl font-semibold mt-6 mb-2 text-blue-600">Digital Services</h3>
+  <ul class="list-disc list-inside text-gray-700 mb-6">
+    <li>SDB Mobile Banking</li>
+    <li>Internet Banking for businesses</li>
+    <li>UPay Digital Payment Platform</li>
+    <li>SMS Banking for updates and transactions</li>
+  </ul>
+
+  <h3 class="text-2xl font-semibold mt-6 mb-2 text-blue-600">Awards & Recognition</h3>
+  <ul class="list-disc list-inside text-gray-700 mb-6">
+    <li>2010: 2nd Best Microfinance Institution in the World by Mix Market Global USA</li>
+    <li>2018: Fastest Growing MSME Bank in Sri Lanka by Global Banking &amp; Finance Review</li>
+  </ul>
+
+  <h3 class="text-2xl font-semibold mt-6 mb-2 text-blue-600">Leadership</h3>
+  <p class="text-gray-700">
+    Chairperson: Dinithi Ratnayake<br />
+    CEO (since 2024): Kapila Ariyaratne
+  </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-gradient-to-r from-white via-blue-100 to-blue-200 py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold mb-10 text-primary text-center">Contact Us</h2>
+      
+      <div class="grid md:grid-cols-2 gap-10">
+        <div>
+          <p class="mb-4 text-gray-800">📞 Phone: +94 91 229 2295</p>
+          <p class="mb-4 text-gray-800">📧 Email: sanasa.ba.et@gmail.com</p>
+          <p class="mb-4 text-gray-800">🏦 Address: Weihena, Baddegama, Sri Lanka</p>
+        </div>
+
+        <form class="space-y-4" action="submited_msg.php" method="POST">
+          <input type="text" name="name" placeholder="Your Name" class="w-full p-3 border rounded" required>
+          <input type="email" name="email" placeholder="Your Email" class="w-full p-3 border rounded" required>
+          <textarea rows="4" name="message" placeholder="Your Message" class="w-full p-3 border rounded" required></textarea>
+          <button type="submit" class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-secondary transition">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white p-6 text-center mt-12">
+    © 2025 SanasaBank. All rights reserved.
+  </footer>
+
+</body>
+</html>
